@@ -1,0 +1,14 @@
+/home/mohammad/Desktop/Csharp_receiver_UDP/Csharp_receiver_UDP/bin/Debug/net10.0/Csharp_receiver_UDP
+/home/mohammad/Desktop/Csharp_receiver_UDP/Csharp_receiver_UDP/bin/Debug/net10.0/Csharp_receiver_UDP.deps.json
+/home/mohammad/Desktop/Csharp_receiver_UDP/Csharp_receiver_UDP/bin/Debug/net10.0/Csharp_receiver_UDP.runtimeconfig.json
+/home/mohammad/Desktop/Csharp_receiver_UDP/Csharp_receiver_UDP/bin/Debug/net10.0/Csharp_receiver_UDP.dll
+/home/mohammad/Desktop/Csharp_receiver_UDP/Csharp_receiver_UDP/bin/Debug/net10.0/Csharp_receiver_UDP.pdb
+/home/mohammad/Desktop/Csharp_receiver_UDP/Csharp_receiver_UDP/obj/Debug/net10.0/Csharp_receiver_UDP.GeneratedMSBuildEditorConfig.editorconfig
+/home/mohammad/Desktop/Csharp_receiver_UDP/Csharp_receiver_UDP/obj/Debug/net10.0/Csharp_receiver_UDP.AssemblyInfoInputs.cache
+/home/mohammad/Desktop/Csharp_receiver_UDP/Csharp_receiver_UDP/obj/Debug/net10.0/Csharp_receiver_UDP.AssemblyInfo.cs
+/home/mohammad/Desktop/Csharp_receiver_UDP/Csharp_receiver_UDP/obj/Debug/net10.0/Csharp_receiver_UDP.csproj.CoreCompileInputs.cache
+/home/mohammad/Desktop/Csharp_receiver_UDP/Csharp_receiver_UDP/obj/Debug/net10.0/Csharp_receiver_UDP.dll
+/home/mohammad/Desktop/Csharp_receiver_UDP/Csharp_receiver_UDP/obj/Debug/net10.0/refint/Csharp_receiver_UDP.dll
+/home/mohammad/Desktop/Csharp_receiver_UDP/Csharp_receiver_UDP/obj/Debug/net10.0/Csharp_receiver_UDP.pdb
+/home/mohammad/Desktop/Csharp_receiver_UDP/Csharp_receiver_UDP/obj/Debug/net10.0/Csharp_receiver_UDP.genruntimeconfig.cache
+/home/mohammad/Desktop/Csharp_receiver_UDP/Csharp_receiver_UDP/obj/Debug/net10.0/ref/Csharp_receiver_UDP.dll
