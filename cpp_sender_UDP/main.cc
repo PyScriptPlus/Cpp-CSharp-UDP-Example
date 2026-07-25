@@ -11,7 +11,7 @@
 int main() {
 
 	int sockfd;
-	const char* message = "C++ & C# connected.\n";
+	const char* message = "C++ & C# connected with UDP protocol.\n";
 	struct sockaddr_in servaddr;
 
 	sockfd = socket(AF_INET, SOCK_DGRAM, 0);
