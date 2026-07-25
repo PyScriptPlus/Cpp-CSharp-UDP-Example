@@ -119,9 +119,9 @@ This project demonstrates:
 
 ## Future Improvements
 
-* TCP version
+* TCP version [TCP Project](https://github.com/PyScriptPlus/Cpp-C-TCP-Example)
 * Bidirectional communication
-* Client/Server chat
+* Client/Server chat ```(Coming Soon)```
 * Binary data transfer
 * JSON message exchange
 * IPv6 support
