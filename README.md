@@ -119,7 +119,7 @@ This project demonstrates:
 
 ## Future Improvements
 
-* TCP version [TCP Project](https://github.com/PyScriptPlus/Cpp-C-TCP-Example)
+* TCP version [TCP Server](https://github.com/PyScriptPlus/Cpp-TCP-Server) [TCP Client](https://github.com/PyScriptPlus/Cpp-TCP-Client)
 * Bidirectional communication
 * Client/Server chat ```(Coming Soon)```
 * Binary data transfer
